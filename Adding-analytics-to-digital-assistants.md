@@ -1,4 +1,3 @@
-# Adding analytics to digital assistants
 Welcome to the _Adding analytics to digital assistants_ lab. You will find all the instructions need to complete this lab below.
 
 ### Step 1 - Build and Configure your app
