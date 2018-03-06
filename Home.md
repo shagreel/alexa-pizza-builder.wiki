@@ -7,4 +7,8 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
 ![ Right click on the directory and choose "New Terminal at Folder"](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/open_term.png?raw=true)
 1. Run the go command by typing `./go` in the terminal. The go command will start a two services.
    1. Your Alexa pizza building app. 
-   2. A proxy to allow the Alexa service to talk to your app through the conference center firewall.
+   1. A proxy to allow the Alexa service to talk to your app through the conference center firewall.
+
+### Step 2 - Configure the service
+1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/).
+![Amazon Developer Signin](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/dev_sign_in.png?raw=true)
