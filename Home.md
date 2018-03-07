@@ -10,5 +10,8 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    1. A proxy to allow the Alexa service to talk to your app through the conference center firewall.
 
 ### Step 2 - Configure the service
-1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/).
-![Amazon Developer Signin](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/dev_sign_in.png?raw=true)
+1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask).
+   * Username: ???
+   * Password: ???
+1. Click on a "Create Skill" button.
+![Create a new skill](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/create_skill.png?raw=true)
