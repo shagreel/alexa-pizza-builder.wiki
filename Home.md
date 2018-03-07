@@ -32,6 +32,7 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    1. Click on the "Build Model" button. This step takes a while to complete.
 ![Configure the model](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/model.png?raw=true)
 # Test your app
+1. Click on the "Test" tab at the top of the page.
 1. Enable your service for testing.
 1. Type the invocation message (summit pizza) in the input text box.
 ![Configure the model](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/test.png?raw=true)
