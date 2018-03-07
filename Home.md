@@ -18,3 +18,14 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
 1. Name the skill anything you want (I named mine "Summit Pizza") and click "Next."
 1. Select a "Custom" skill type and click "Create Skill"
 ![Create a custom skill type](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/custom_skill.png?raw=true)
+1. Configure the Endpoint
+   1. Click on the "Endpoint" option in the left panel.
+   1. Click on the "HTTPS" option.
+   1. Paste the endpoint of your service in the "Default Region" text box. Your app endpoint was printed on the terminal screen when you started your app.
+   1. Select the SSL certificate type that states, "My development endpoint is a sub-domain..."
+   1. Click "Save Endpoints"
+1. Configure the service model
+   1. Click on the "JSON Editor" option in the left panel.
+   1. Either drag and drop the "Intents.json" file from the project folder to the JSON Editor page or copy and paste the contents of the file into the text area.
+   1. DO NOT click the "Save Model" button. Amazon has a bug in their editor and it breaks your model. If you do click the button, repeat step 2 and the skip to step 4.
+   1. Click on the "Build Model" button. This step takes a while to complete.
