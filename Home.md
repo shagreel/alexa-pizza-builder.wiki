@@ -11,7 +11,7 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
 1. Take note of the app endpoint that is displayed when you start your app. You will need that value later.
 
 # Step 2 - Configure the service
-1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask).
+1. Sign in at the <a href="https://developer.amazon.com/alexa/console/ask" target="_blank">Amazon Developer Portal</a>.
    * Username: ???
    * Password: ???
 1. Click on a "Create Skill" button.
