@@ -1,6 +1,6 @@
 Welcome to the _Adding analytics to digital assistants_ lab. You will find all the instructions need to complete this lab below.
 
-# Step 1 - Build and Configure your app
+# Step 1 - Build and configure your app
 1. Download the project https://github.com/shagreel/alexa-pizza-builder/archive/master.zip.
 1. Unzip the downloaded file. (Double click on it.)
 1. Open the terminal app in the project directory by right clicking on the directory and choosing "New Terminal at Folder".
@@ -31,3 +31,9 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    1. DO NOT click the "Save Model" button. Amazon has a bug in their editor and it breaks your model. If you do click the button, repeat step ii and then skip to step iv.
    1. Click on the "Build Model" button. This step takes a while to complete.
 ![Configure the model](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/model.png?raw=true)
+# Test your app
+1. Enable your service for testing.
+1. Type the invocation message (summit pizza) in the input text box.
+![Configure the model](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/test.png?raw=true)
+1. You will see the response that your app gives in the box below the input. You can continue to have a conversation with your app by typing new things in the text box. You can also hold down the microphone icon on the right side of the input box and speak to your app.
+1. Have fun creating and ordering pizzas.
