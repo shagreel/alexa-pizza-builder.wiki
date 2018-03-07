@@ -8,6 +8,7 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
 1. Run the go command by typing `./go` in the terminal. The go command will start a two services.
    1. Your Alexa pizza building app. 
    1. A proxy to allow the Alexa service to talk to your app through the conference center firewall.
+1. Take note of the app endpoint that is displayed when you start your app. You will need that value later.
 
 # Step 2 - Configure the service
 1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask).
