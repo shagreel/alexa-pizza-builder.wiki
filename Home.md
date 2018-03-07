@@ -1,6 +1,6 @@
 Welcome to the _Adding analytics to digital assistants_ lab. You will find all the instructions need to complete this lab below.
 
-### Step 1 - Build and Configure your app
+# Step 1 - Build and Configure your app
 1. Download the project https://github.com/shagreel/alexa-pizza-builder/archive/master.zip.
 1. Unzip the downloaded file. (Double click on it.)
 1. Open the terminal app in the project directory by right clicking on the directory and choosing "New Terminal at Folder".
@@ -9,7 +9,7 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    1. Your Alexa pizza building app. 
    1. A proxy to allow the Alexa service to talk to your app through the conference center firewall.
 
-### Step 2 - Configure the service
+# Step 2 - Configure the service
 1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask).
    * Username: ???
    * Password: ???
