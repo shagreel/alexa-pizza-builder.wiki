@@ -1,6 +1,14 @@
 Welcome to the _Adding analytics to digital assistants_ lab. You will find all the instructions need to complete this lab below.
-
-# Step 1 - Build and configure your app
+# Step 1 - Create an Amazon developer account
+1. Go to the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask).
+1. You can just sign in if you already have a developer account, otherwise click on "Create your Amazon Developer account".
+1. Fill in your name, email and a password, then Click on "Create your Amazon Developer account".
+1. There are now three tabs to fill out:
+   1. Fill out your personal information. Click "Save and Continue".
+   1. Accept the App Distribution Agreement. Scroll down and click "Accept and Continue".
+   1. Choose "No" on both of the options on the Payments tab. Click "Save and Continue".
+1.  You now have a Amazon developer account.
+# Step 2 - Build and configure your app
 1. Download the project https://github.com/shagreel/alexa-pizza-builder/archive/master.zip.
 1. Unzip the downloaded file. (Double click on it.)
 1. Open the terminal app in the project directory by right clicking on the directory and choosing "New Terminal at Folder".
@@ -10,7 +18,7 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    1. A proxy to allow the Alexa service to talk to your app through the conference center firewall.
 1. Take note of the app endpoint that is displayed when you start your app. You will need that value later.
 
-# Step 2 - Configure the service
+# Step 3 - Configure the service
 1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask) (Cmd-Click to open in a new tab).
    * Username: ???
    * Password: ???
@@ -31,7 +39,7 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    1. DO NOT click the "Save Model" button. Amazon has a bug in their editor and it breaks your model. If you do click the button, repeat step ii and then skip to step iv.
    1. Click on the "Build Model" button. This step takes a while to complete.
 ![Configure the model](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/model.png?raw=true)
-# Test your app
+# Step 4 - Test your app
 1. Click on the "Test" tab at the top of the page.
 1. Enable your service for testing.
 1. Type the invocation message (summit pizza) in the input text box.
