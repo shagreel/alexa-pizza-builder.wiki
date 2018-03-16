@@ -19,11 +19,9 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
 1. Take note of the app endpoint that is displayed when you start your app. You will need that value later.
 
 # Step 3 - Configure the service
-1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask) (Cmd-Click to open in a new tab).
-   * Username: ???
-   * Password: ???
+1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask) (⌘-Click to open in a new tab). You may already be logged in if you followed step 1.
 1. Click on a "Create Skill" button.
-1. Name the skill anything you want (I named mine "Summit Pizza") and click "Next."
+1. Name the skill anything you want (I named mine "Summit Pizza") and click "Next".
 1. Select a "Custom" skill type and click "Create Skill"
 ![Create a custom skill type](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/custom_skill.png?raw=true)
 1. Configure the Endpoint
