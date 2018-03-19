@@ -45,3 +45,43 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
 ![Configure the model](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/test.png?raw=true)
 1. You will see the response that your app gives in the box below the input. You can continue to have a conversation with your app by typing new things in the text box. You can also hold down the microphone icon on the right side of the input box and speak to your app.
 1. Have fun creating and ordering pizzas.
+
+# Step 4 - Add Analytics
+1. Open the pizza.js file in an editor. 
+1. Find the `app.track` function.
+   ```javascript
+   app.track = function(request, response, type) {
+   }
+   ```
+1. Change the function so it looks like the following (copy/paste the code).
+   ```javascript
+   app.track = function(request, response, type) {
+     // Always track the app id and version
+     request.analytics.contextData("a.AppID", "SummitPizza1.0")
+     // Track the type of request, ie. Launch, Intent, Cancel, etc.
+     request.analytics.contextData("RequestType", request.type());
+     // If this is a new session send a launch event
+     if (request.data.session.new) {
+       request.analytics.contextData("a.LaunchEvent", 1);
+     }
+     // Hash the user id and set it as the visitor id
+     request.analytics.visitorId(crypto.createHash('sha1').update(request.userId).digest('hex'));
+     if (request.type() == "IntentRequest") {
+       // Track the intent in the pageName variable
+       request.analytics.pageName(request.data.request.intent.name);
+       // Track the intent in the context data also (This could also be done with processing rules) 
+       request.analytics.contextData("Intent", request.data.request.intent.name);
+       if (request.data.request.intent.slots && Object.keys(request.data.request.intent.slots).length > 0) {
+         var slotName;
+         for (slotName in request.data.request.intent.slots) {
+           // Track the slot value the customer chose
+           request.analytics.contextData("Slot", request.data.request.intent.slots[slotName].value);
+         }
+       }
+     } else {
+       // If this is not an intent type store the request type in the intent variable
+       request.analytics.pageName(request.type());
+       request.analytics.contextData("Intent", request.type());
+     }
+   }
+   ```
