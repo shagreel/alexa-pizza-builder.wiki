@@ -1,3 +1,4 @@
+![](https://github.com/shagreel/alexa-pizza-builder/raw/master/docs/footer.png)
 Welcome to the _Adding analytics to digital assistants_ lab. You will find all the instructions need to complete this lab below.
 # Step 1 - Create an Amazon developer account
 1. Go to the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask).
