@@ -85,3 +85,4 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
      }
    }
    ```
+1. When you save the pizza.js file, the service will automatically restart. Now as you prepare pizza orders you will see analytics data being collected on the real-time dashboard at the front of the room.
