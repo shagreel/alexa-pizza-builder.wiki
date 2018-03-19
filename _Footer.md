@@ -1,1 +1,0 @@
-![footer](https://github.com/shagreel/alexa-pizza-builder/raw/master/docs/footer.png)
