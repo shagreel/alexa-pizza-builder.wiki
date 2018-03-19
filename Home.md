@@ -12,12 +12,12 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
 # Step 2 - Build and configure your app
 1. Download the project https://github.com/shagreel/alexa-pizza-builder/archive/master.zip.
 1. Unzip the downloaded file. (Double click on it.)
-1. Open the terminal app in the project directory by right clicking on the directory and choosing "New Terminal at Folder".
-![ Right click on the directory and choose "New Terminal at Folder"](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/open_term.png?raw=true)
+1. Open the terminal app in the project folder by right clicking on the folder and choosing "New Terminal at Folder".
+![ Right click on the folder and choose "New Terminal at Folder"](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/open_term.png?raw=true)
 1. Run the go command by typing `./go` in the terminal. The go command will start a two services.
    1. Your Alexa pizza building app. 
    1. A proxy to allow the Alexa service to talk to your app through the conference center firewall.
-1. Take note of the app endpoint that is displayed when you start your app. You will need that value later.
+1. Take note of the app endpoint that is displayed when you start your app. You will need that value later. It will be in red and should look like `https://--------.ngrok.io/pizza`
 
 # Step 3 - Configure the service
 1. Sign in at the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask) (⌘-Click to open in a new tab). You may already be logged in if you followed step 1.
@@ -38,16 +38,22 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    1. DO NOT click the "Save Model" button. Amazon has a bug in their editor and it breaks your model. If you do click the button, repeat step ii and then skip to step iv.
    1. Click on the "Build Model" button. This step takes a while to complete.
 ![Configure the model](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/model.png?raw=true)
+
 # Step 4 - Test your app
 1. Click on the "Test" tab at the top of the page.
 1. Enable your service for testing.
-1. Type the invocation message (summit pizza) in the input text box.
+1. Type the invocation message `summit pizza` in the input text box.
+   * This is not the name of your service. The invocation message was specified in the Intents.json file.
 ![Configure the model](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/test.png?raw=true)
 1. You will see the response that your app gives in the box below the input. You can continue to have a conversation with your app by typing new things in the text box. You can also hold down the microphone icon on the right side of the input box and speak to your app.
-1. Have fun creating and ordering pizzas.
+1. Have fun creating and ordering pizzas. You can say things like:
+   * Alexa, ask summit pizza to make me a pizza
+   * I'd like a thick crust.
+   * What are my options?
+   * Order my pizza.
 
-# Step 4 - Add Analytics
-1. Open the pizza.js file in an editor. 
+# Step 5 - Add Analytics
+1. From the project folder, open the pizza.js file in an editor. 
 1. Find the `app.track` function.
    ```javascript
    app.track = function(request, response, type) {
