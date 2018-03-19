@@ -1,4 +1,4 @@
-![](https://github.com/shagreel/alexa-pizza-builder/raw/master/docs/footer.png)
+![header](https://github.com/shagreel/alexa-pizza-builder/raw/master/docs/footer.png)
 Welcome to the _Adding analytics to digital assistants_ lab. You will find all the instructions need to complete this lab below.
 # Step 1 - Create an Amazon developer account
 1. Go to the [Amazon Developer Portal](https://developer.amazon.com/alexa/console/ask).
@@ -86,3 +86,5 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    }
    ```
 1. When you save the pizza.js file, the service will automatically restart. Now as you prepare pizza orders you will see analytics data being collected on the real-time dashboard at the front of the room.
+
+![footer](https://github.com/shagreel/alexa-pizza-builder/raw/master/docs/footer.png)
