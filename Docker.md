@@ -9,12 +9,12 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    1. Accept the App Distribution Agreement. Scroll down and click "Accept and Continue".
    1. Choose "No" on both of the options on the Payments tab. Click "Save and Continue".
 1.  You now have a Amazon developer account.
-# Step 2 - Build and configure your app
-1. Download the project https://github.com/shagreel/alexa-pizza-builder/archive/master.zip.
-1. Unzip the downloaded file. (Double click on it.)
-1. Open the terminal app in the project folder by right clicking on the folder and choosing "New Terminal at Folder".
-![ Right click on the folder and choose "New Terminal at Folder"](https://github.com/shagreel/alexa-pizza-builder/blob/master/docs/open_term.png?raw=true)
-1. Run the go command by typing `./go` in the terminal. The go command will start a two services.
+# Step 2 - Run your app
+1. Install docker.
+   * Docker for Mac - (https://docs.docker.com/docker-for-mac/install/)
+   * Docker for Windows 10 - (https://docs.docker.com/docker-for-windows/install/)
+1. Open a terminal window.
+1. Start the application by running `docker run -it -p 8080:8080 shagreel/summitpizza`. This will start a two services.
    1. Your Alexa pizza building app. 
    1. A proxy to allow the Alexa service to talk to your app through the conference center firewall.
 1. Take note of the app endpoint that is displayed when you start your app. You will need that value later. It will be in red and should look like `https://--------.ngrok.io/pizza`
@@ -52,45 +52,8 @@ Welcome to the _Adding analytics to digital assistants_ lab. You will find all t
    * What are my options?
    * Order my pizza.
 
-# Step 5 - Add Analytics
-1. From the project folder, open the pizza.js file in an editor. 
-1. Find the `app.track` function.
-   ```javascript
-   app.track = function(request, response, type) {
-   }
-   ```
-1. Change the function so it looks like the following (copy/paste the code).
-   ```javascript
-   app.track = function(request, response, type) {
-     // Always track the app id and version
-     request.analytics.contextData("a.AppID", "SummitPizza1.0")
-     // Track the type of request, ie. Launch, Intent, Cancel, etc.
-     request.analytics.contextData("RequestType", request.type());
-     // If this is a new session send a launch event
-     if (request.data.session.new) {
-       request.analytics.contextData("a.LaunchEvent", 1);
-     }
-     // Hash the user id and set it as the visitor id
-     request.analytics.visitorId(crypto.createHash('sha1').update(request.userId).digest('hex'));
-     if (request.type() == "IntentRequest") {
-       // Track the intent in the pageName variable
-       request.analytics.pageName(request.data.request.intent.name);
-       // Track the intent in the context data also (This could also be done with processing rules) 
-       request.analytics.contextData("Intent", request.data.request.intent.name);
-       if (request.data.request.intent.slots && Object.keys(request.data.request.intent.slots).length > 0) {
-         var slotName;
-         for (slotName in request.data.request.intent.slots) {
-           // Track the slot value the customer chose
-           request.analytics.contextData("Slot", request.data.request.intent.slots[slotName].value);
-         }
-       }
-     } else {
-       // If this is not an intent type store the request type in the intent variable
-       request.analytics.pageName(request.type());
-       request.analytics.contextData("Intent", request.type());
-     }
-   }
-   ```
-1. When you save the pizza.js file, the service will automatically restart. Now as you prepare pizza orders you will see analytics data being collected on the real-time dashboard at the front of the room.
+# Step 5 - Inspect the Analytics
+1. Look at the analytics.js file: (https://github.com/shagreel/alexa-pizza-builder/blob/complete/analytics.js)
+1. Look at the app.track method of the pizza.js file: (https://github.com/shagreel/alexa-pizza-builder/blob/complete/pizza.js)
 
 ![footer](https://github.com/shagreel/alexa-pizza-builder/raw/master/docs/footer.png)
